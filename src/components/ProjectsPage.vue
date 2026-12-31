@@ -83,13 +83,6 @@ export default {
           tags: ['Godot', 'GDScript'],
         },
         {
-          title: 'Tumble',
-          description: 'A customizable little animated character that lives on your web page.',
-          image: require('@/assets/TumbleThumbnail.png'),
-          repo: 'https://github.com/rory-wagner/tumble',
-          tags: ['JavaScript', 'Web Animation', 'NPM'],
-        },
-        {
           title: 'DPM',
           description: 'A simple password manager that uses a deterministic algorithm to generate passwords based on a master password and a site name.',
           image: require('@/assets/DPMScreenshot.png'),
